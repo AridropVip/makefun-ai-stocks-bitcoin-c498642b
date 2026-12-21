@@ -14,6 +14,7 @@ def check(line: str) -> None:
     assert 1 <= len(line) <= 180, len(line)
     assert "Bitcoin" in line and "AI stocks" in line
     assert "12 months" in line
+    assert "beats" in line and ":" in line  # one winner, then the reason
     assert "\n" not in line.strip()
 
 
